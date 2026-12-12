@@ -4,7 +4,24 @@ Tienda en línea de **Ferretería Lozada**, el local familiar de Chillogallo, al
 
 El repositorio se llama `tienda-ferreteria-lozada`. Antes se llamaba `PaginaWebFerreteriaLozada`.
 
-**Tienda en vivo:** [pagina-web-ferreteria-lozada.vercel.app](https://pagina-web-ferreteria-lozada.vercel.app)
+[![Demo en vivo](https://img.shields.io/badge/Demo-en%20vivo-2ea44f?style=for-the-badge)](https://pagina-web-ferreteria-lozada.vercel.app) &nbsp; [pagina-web-ferreteria-lozada.vercel.app](https://pagina-web-ferreteria-lozada.vercel.app) (público, sin login)
+
+<table>
+  <tr>
+    <td><img src="docs/capturas/inicio-escritorio.png" alt="Inicio de la tienda en escritorio" width="420"></td>
+    <td><img src="docs/capturas/catalogo-escritorio.png" alt="Catálogo de productos en escritorio" width="420"></td>
+    <td><img src="docs/capturas/inicio-movil.png" alt="Inicio de la tienda en el celular" width="170"></td>
+  </tr>
+  <tr>
+    <td align="center">Inicio</td>
+    <td align="center">Catálogo</td>
+    <td align="center">Inicio (celular)</td>
+  </tr>
+</table>
+
+<sub>Más capturas: [catálogo en el celular](docs/capturas/catalogo-movil.png).</sub>
+
+Hecha por **Joshua Lozada** para el negocio de su familia. Más abajo: tecnologías, funciones y cómo correrla.
 
 ---
 
